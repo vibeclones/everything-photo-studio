@@ -1,0 +1,2 @@
+Built from HeyPuter/everything at commit 97b07c0 (src/photo-studio).
+https://github.com/HeyPuter/everything/tree/97b07c0/src/photo-studio
